@@ -37,5 +37,5 @@ Organización & epmezar el primer Sprint.
 ---
 
 ## 📘 Decisions
-🌱 Yeferson - creación de repo & Wiki.
+🌱 Yeferson - creación de repo & Wiki.  
 🌱 Ana Belen - UMLs & Histirias de Usuario
