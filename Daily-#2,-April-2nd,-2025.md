@@ -37,4 +37,5 @@ Organización & epmezar el primer Sprint.
 ---
 
 ## 📘 Decisions
-🌱 Asignación del rol de Product Owner a Ayelén.
+🌱 Yeferson - creación de repo & Wiki.
+🌱 Ana Belen - UMLs & Histirias de Usuario
