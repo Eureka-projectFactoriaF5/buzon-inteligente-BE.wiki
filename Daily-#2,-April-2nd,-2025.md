@@ -25,9 +25,10 @@ Organización & epmezar el primer Sprint.
 
 ## 🗣️ Discussion topics
 
-| **Time**        | **Item** | **Presenters** |
+| **Time**       | **Item** | **Presenters** |
 |----------------|----------|----------------|
-| 14:25 - 15:00  | - **Ayelén**: Preguntarle a Gonzalo (proponiendo soluciones): gestión de cierre accidental de puerta; gestión de llamada. Definir MVP.  <br> - **Marta**: 1) Gestionar cierre por error de la puerta por parte del repartidor: posible solución, pedir confirmación <br> 2) Gestión de la llamada: posible solución, mensaje de "Código erróneo, póngase en contacto con el usuario". <br> 3) Notificaciones, es necesario push y correo en cualquier tipo de aviso (solo especifica en entrega). ¿Nos planteamos solo correo? <br> 4) Flujo de registro de nuevos usuarios, ¿el pasar por el administrador es por autentificación? ¿A través de un formulario? <br> 5) ¿Qué son las reglas de operación, tiempo y restricciones de acceso? <br> - **Grigory**: 1) asuntos de gestión. 2) idioma del proyecto – inglés (el código y repo). 3) el briefing es negociable. | Todo el equipo |
+| 14:25 - 15:00  | 1) **Jira & Confluence**: migración Confluence a Wiki. <br> 2) **Acceso y límite de 10 personas para Jira** – ¿crear separada para la parte del testing? <br> 3) **Organización** para ambos repos y creación el repo de back. <br> 4) **UMLs & diagrama entidad relación**. <br> 5) **Definir el MVP** (con detalles por 4 sprints) – 03/04/2025. <br> 6) **Preparar preguntas y dudas** para la reunión con el Cliente. <br> 7) **Repartir roles**. <br> 8) **Empezar el primer sprint** y poner las tareas y historias de usuario en el Jira. | Todo el equipo |
+
 
 ---
 
