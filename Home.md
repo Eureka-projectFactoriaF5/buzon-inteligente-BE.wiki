@@ -48,9 +48,9 @@ Se invita a todos los miembros del equipo a colaborar en la actualización y mej
 
 ## Recursos Adicionales
 
-- [Repositorio GitHub](https://github.com/tu-organizacion/buzon-inteligente)  
+- [Repositorio GitHub](https://github.com/Eureka-projectFactoriaF5/buzon-inteligente-BE)  
   Acceso al código fuente y gestión de versiones.
-- [Jira del Proyecto](https://tu-jira.com/proyecto/buzon-inteligente)  
+- [Jira del Proyecto](https://grigorivladimiro.atlassian.net/jira/software/projects/BUZ/boards/36/backlog)  
   Seguimiento de tareas, incidencias y planificación.
 - [Guía de Uso de GitHub](./Guia_de_GitHub.md)  
   Instrucciones para la correcta gestión y colaboración en el repositorio.
