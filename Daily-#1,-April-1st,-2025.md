@@ -1,30 +1,41 @@
-spiral calendar Date
+# 2025-04-01 Meeting notes
 
+📅 **Date**  
 Apr 1, 2025
 
- Participants
+## 👥 Participants
+- @Juan esteban Castro  
+- @Yeferson Gaviria  
+- @Lanny Rivero Canino  
+- @Naudelyn  
+- Ana Belen  
+- @María Ayelén Marcos Nacht  
+- @Alberto Garcia  
+- Marta Bernardo  
+- @Jose Romero  
+- Mabel Rincon  
+- Alejandra Fernandez  
+- @Grigory Vladimiro
 
-@Juan esteban Castro @Yeferson Gaviria @Lanny Rivero Canino @Naudelyn Ana Belen @María Ayelén Marcos Nacht @Alberto Garcia Marta Bernardo @Jose Romero Mabel Rincon Alejandra Fernandez @Grigory Vladimiro
+---
 
-goal net Goals
-
+## 📕 Goals
 Debatir el briefing y aclarar las dudas.
 
-<h2 data-renderer-start-pos="164" id="\uD83D\uDDE3-Discussion-topics" style="margin: 1.4em 0px 0px; padding: 0px; font: 600 1.43em / 1.2 ui-sans-serif, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Ubuntu, &quot;Helvetica Neue&quot;, sans-serif; color: rgb(41, 42, 46); letter-spacing: normal; text-transform: none; scroll-margin-top: 56px; orphans: 2; text-align: start; text-indent: 0px; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre-wrap; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span data-annotation-inline-node="true" data-annotation-mark="true" data-renderer-start-pos="163"><span data-emoji-id="1f5e3" data-emoji-short-name=":speaking_head:" data-emoji-text="\uD83D\uDDE3"><span data-testid="image-emoji-:speaking_head:" data-emoji-type="image" class="_2rkosqtm _19pk1n1a _2hwxidpf _otyr1n1a _18u0idpf _bfhk18uv _1e0c1o8l _s7n4nkob _v4pn1ule _tn8j166n _3naf166n _160jewfl _1theewfl _1kogh2mm _qyp0ewfl _nt751r31 _49pcglyw _1hvw1o36 _7ehi1vm4 _491113zc emoji-common-main-styles emoji-common-node  emoji-common-emoji-image" title=":speaking_head:" style="border-radius: var(--ds-border-radius-100,3px); display: inline-block; background-color: initial; margin: -1px 0px; vertical-align: middle;"><img loading="lazy" src="https://pf-emoji-service--cdn.us-east-1.prod.public.atl-paas.net/standard/ef8b0642-7523-4e13-9fd3-01b65648acf6/32x32/1f5e3.png" alt="speaking head" data-emoji-short-name=":speaking_head:" data-emoji-id="1f5e3" data-emoji-text="🗣️" class="emoji" width="20" height="20" data-vc="emoji" style="margin: 0px; padding: 0px; border: 0px; display: block; visibility: visible;"></span></span></span> Discussion topics<span role="presentation" class="heading-anchor-wrapper" style="position: absolute; height: 1.2em; margin-left: var(--ds-space-075, 6px);"><button data-testid="anchor-button" aria-hidden="true" type="button" class="cc-wf6gg8" style="font-family: inherit; display: inline; outline: none; background-color: transparent; border: none; color: var(--ds-icon, #44546F); cursor: pointer; right: 0px; padding-left: 0px; padding-right: 0px; opacity: 0; transform: translate(-8px, 0px); transition: opacity 0.2s, transform 0.2s;"><span role="img" aria-label="Copy" class="cc-kxjlgc" style="box-sizing: border-box; flex-shrink: 0; padding-inline-start: var(--ds--button--new-icon-padding-start,0); padding-inline-end: var(--ds--button--new-icon-padding-end,0); line-height: 1; display: inline-block; color: var(--ds-icon-subtle, #626F86);"><svg fill="none" viewBox="0 0 16 16" role="presentation" class="cc-1t4wpzr"><path fill="currentcolor" fill-rule="evenodd" d="M8.22 2.22a3.932 3.932 0 1 1 5.56 5.56l-2.25 2.25-1.06-1.06 2.25-2.25a2.432 2.432 0 0 0-3.44-3.44L7.03 5.53 5.97 4.47zm3.06 3.56-5.5 5.5-1.06-1.06 5.5-5.5zM2.22 8.22l2.25-2.25 1.06 1.06-2.25 2.25a2.432 2.432 0 0 0 3.44 3.44l2.25-2.25 1.06 1.06-2.25 2.25a3.932 3.932 0 1 1-5.56-5.56" clip-rule="evenodd"></path></svg></span></button></span></h2><span data-testid="visually-hidden-heading-anchor" class="_ca0qidpf _u5f3idpf _n3tdidpf _19bvidpf _19itidpf _1reo15vq _18m915vq _1bsbt94y _4t3it94y _kqswstnw _ogto7mnp _o5721q9c" style="border: 0px; white-space: nowrap; padding: 0px; overflow: hidden; position: absolute; height: 1px; width: 1px; clip: rect(1px, 1px, 1px, 1px); color: rgb(41, 42, 46); font-family: &quot;Atlassian Sans&quot;, ui-sans-serif, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Ubuntu, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span role="presentation" class="heading-anchor-wrapper"><button data-testid="anchor-button" aria-hidden="false" tabindex="-1" aria-label="Copy link to heading" aria-labelledby="\uD83D\uDDE3-Discussion-topics" type="button" class="cc-wf6gg8" style="font-family: inherit; display: inline; outline: none; background-color: transparent; border: none; color: var(--ds-icon, #44546F); cursor: pointer; right: 0px;"><span role="img" aria-label="Copy" class="cc-kxjlgc" style="box-sizing: border-box; flex-shrink: 0; padding-inline-start: var(--ds--button--new-icon-padding-start,0); padding-inline-end: var(--ds--button--new-icon-padding-end,0); line-height: 1; display: inline-block; color: var(--ds-icon-subtle, #626F86);"><svg fill="none" viewBox="0 0 16 16" role="presentation" class="cc-1t4wpzr"><path fill="currentcolor" fill-rule="evenodd" d="M8.22 2.22a3.932 3.932 0 1 1 5.56 5.56l-2.25 2.25-1.06-1.06 2.25-2.25a2.432 2.432 0 0 0-3.44-3.44L7.03 5.53 5.97 4.47zm3.06 3.56-5.5 5.5-1.06-1.06 5.5-5.5zM2.22 8.22l2.25-2.25 1.06 1.06-2.25 2.25a2.432 2.432 0 0 0 3.44 3.44l2.25-2.25 1.06 1.06-2.25 2.25a3.932 3.932 0 1 1-5.56-5.56" clip-rule="evenodd"></path></svg></span></button></span></span><div class="pm-table-container with-shadow-observer" data-layout="custom" style="margin: 0 auto var(--ds-space-200, 16px); padding: 0px; position: relative; box-sizing: border-box; clear: both; z-index: 0; transition: 0.1s linear; display: flex; flex-direction: column; color: rgb(41, 42, 46); font-family: &quot;Atlassian Sans&quot;, ui-sans-serif, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Ubuntu, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre-wrap; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; width: 760px;"><div class="pm-table-sticky-scrollbar-sentinel-top" data-testid="sticky-scrollbar-sentinel-top" style="margin: -1px 0px 0px; padding: 0px; position: absolute; width: 760px; height: 1px; visibility: hidden; top: 132px;"></div><div class="cc-12efcmn" style="margin: 0px; padding: 0px; position: absolute;"></div><div class="pm-table-wrapper" style="margin: 0px; padding: 0px; overflow-x: auto; display: flex;"><div class="sentinel-left" style="margin: 0px; padding: 0px; height: calc(100% - 24px); width: 0px; min-width: 0px;"></div>
-Time | Item | Presenters
--- | -- | --
-15:00 - 15:30 | Ayelén: Preguntarle a Gonzalo (proponiendo soluciones): gestión de cierre accidental de puerta; gestión de llamada. Definir MVP.Marta: 1) Gestionar cierre por error de la puerta por parte del repartidor: posible solución, pedir confirmación 2) Gestión de la llamada: posible solución, mensaje de "Código erróneo, póngase en contacto con el usuario". 3) Notificaciones, es necesario push y correo en cualquier tipo de aviso (solo especifica en entrega). ¿Nos planteamos solo correo?". 4) Flujo de registro de nuevos usuarios, ¿el pasar por el administrador es por autentificación? ¿A través de un formulario? 5) ¿Qué son las reglas de operación, tiempo y restricciones de acceso?Grigory: 1) asuntos de gestión. 2) idioma del proyecto - inglés (el código y repo). 3)el briefing es negociable. | @María Ayelén Marcos Nacht Marta Bernardo @Grigory Vladimiro
+---
 
-</div></div>
+## 🗣️ Discussion topics
 
-check mark button Action items de Arancha
+| **Time**        | **Item** | **Presenters** |
+|----------------|----------|----------------|
+| 15:00 - 15:30  | - **Ayelén**: Preguntarle a Gonzalo (proponiendo soluciones): gestión de cierre accidental de puerta; gestión de llamada. Definir MVP.  <br> - **Marta**: 1) Gestionar cierre por error de la puerta por parte del repartidor: posible solución, pedir confirmación <br> 2) Gestión de la llamada: posible solución, mensaje de "Código erróneo, póngase en contacto con el usuario". <br> 3) Notificaciones, es necesario push y correo en cualquier tipo de aviso (solo especifica en entrega). ¿Nos planteamos solo correo? <br> 4) Flujo de registro de nuevos usuarios, ¿el pasar por el administrador es por autentificación? ¿A través de un formulario? <br> 5) ¿Qué son las reglas de operación, tiempo y restricciones de acceso? <br> - **Grigory**: 1) asuntos de gestión. 2) idioma del proyecto – inglés (el código y repo). 3) el briefing es negociable. | @María Ayelén Marcos Nacht<br> Marta Bernardo<br> @Grigory Vladimiro |
 
+---
 
+## ✅ Action items de Arancha
+- [x] Hacer el daily de 02/04/2025 juntos.
 
-Hacer el daily de 02/04/2025 juntos.
- 
+---
 
-right arrow curving up Decisions
-
-
-Asignación del rol de Product Owner a Ayelén.
+## 📘 Decisions
+🌱 Asignación del rol de Product Owner a Ayelén.
