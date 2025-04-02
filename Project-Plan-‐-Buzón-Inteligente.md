@@ -6,9 +6,9 @@
 
 | Role          | Person(s) |
 |---------------|-----------|
-| **Driver**    | @Grigory Vladimiro |
-| **Approver**  | @María Ayelén Marcos Nacht |
-| **Contributors** | @Juan esteban Castro, @Yeferson Gaviria, @Lanny Rivero Canino, @Naudelyn, Ana Belen, @María Ayelén Marcos Nacht, @Alberto Garcia, Marta Bernardo, @Jose Romero, Mabel Rincon, Alejandra Fernandez, @Grigory Vladimiro |
+| **Driver**    | Grigory Vladimiro |
+| **Approver**  | María Ayelén Marcos Nacht |
+| **Contributors** | Juan esteban Castro, Yeferson Gaviria, Lanny Rivero Canino, Naudelyn, Ana Belen, María Ayelén Marcos Nacht, Alberto Garcia, Marta Bernardo, Jose Romero, Mabel Rincon, Alejandra Fernandez, Grigory Vladimiro |
 | **Informed**  | Arancha Fernandez |
 
 ---
@@ -71,11 +71,11 @@
 
 | **Milestone** | **Owner**                    | **Deadline** | **Status**      |
 |---------------|-------------------------------|--------------|-----------------|
-| Sprint 1      | @María Ayelén Marcos Nacht    |              | `IN PROGRESS`   |
-| Sprint 2      | @María Ayelén Marcos Nacht    |              | `NOT STARTED`   |
-| Sprint 3      | @María Ayelén Marcos Nacht    |              | `NOT STARTED`   |
-| Sprint 4      | @María Ayelén Marcos Nacht    |              | `NOT STARTED`   |
-| Deploy        | Mabel Rincon, @Grigory Vladimiro |           | `NOT STARTED`   |
+| Sprint 1      | María Ayelén Marcos Nacht    |              | `IN PROGRESS`   |
+| Sprint 2      | María Ayelén Marcos Nacht    |              | `NOT STARTED`   |
+| Sprint 3      | María Ayelén Marcos Nacht    |              | `NOT STARTED`   |
+| Sprint 4      | María Ayelén Marcos Nacht    |              | `NOT STARTED`   |
+| Deploy        | Mabel Rincon, Grigory Vladimiro |           | `NOT STARTED`   |
 
 ---
 
