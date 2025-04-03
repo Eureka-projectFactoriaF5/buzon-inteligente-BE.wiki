@@ -27,7 +27,7 @@ Organización & epmezar el primer Sprint.
 
 | **Time**       | **Item** | **Presenters** |
 |----------------|----------|----------------|
-| 08:50 - 9:10  | 1) **Jira & Confluence**: migración Confluence a Wiki. <br> 2) **Acceso y límite de 10 personas para Jira** – ¿crear separada para la parte del testing? <br> 3) **Organización** para ambos repos y creación el repo de back. <br> 4) **UMLs & diagrama entidad relación**. <br> 5) **Definir el MVP** (con detalles por 4 sprints) – 03/04/2025. <br> 6) **Preparar preguntas y dudas** para la reunión con el Cliente. <br> 7) **Repartir roles**. <br> 8) **Empezar el primer sprint** y poner las tareas y historias de usuario en el Jira. | Todo el equipo |
+| 08:50 - 09:10  | 1) **Intro** – práctica de los demás países. <br> 2) **Separación de Jira**: separación de la parte del testing. <br> 3) **Inicio del primer Sprint**, del 1 al 4 de abril con el objetivo final de definir el MVP. <br> 4) **Flujo de trabajo para la reunión Daily**: breve aportación de cada miembro durante 1 minuto aprox. <br> 5) **Crear la tarea de Entidad Relación**. Asignar la tarea a Alberto. <br> 6) **Repartir las Historias de Usuario** – autogestión, Ana Belen, Nau y Jose. <br> 7) **Ofrecer la Plantilla de Planificación a Ayelén** para la reunión con el Cliente Final. <br> 8) **Documentar el MVP** después de la reunión con Arancha y ajustar la Plantilla de Planificación. | Todo el equipo |
 
 
 ---
