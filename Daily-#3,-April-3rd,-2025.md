@@ -1,6 +1,6 @@
 
 📅 **Date**  
-Apr 2, 2025
+Apr 3, 2025
 
 ## 👥 Participants
 - Juan esteban Castro  
