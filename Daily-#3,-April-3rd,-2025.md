@@ -33,10 +33,10 @@ Organización & epmezar el primer Sprint.
 ---
 
 ## ✅ Action items de Arancha
-- [x] Hasta el lunes no picar el código.
+- [x] Reunion con Ayelén y Alejandro sobre el MVP.
 
 ---
 
 ## 📘 Decisions
-🌱 Yeferson - creación de repo & Wiki.  
-🌱 Ana Belen - UMLs & Historias de Usuario
+🌱 Alberto - diagrama de relación.  
+🌱 Ana Belen - UMLs (cont).
