@@ -33,5 +33,5 @@ Organización & epmezar el primer Sprint.
 ---
 
 ## 📘 Decisions
-🌱  Cerrar el primer Sprint
+🌱  Cerrar el primer Sprint. 
 🌱  Separar el Jira (BE/Testing)
