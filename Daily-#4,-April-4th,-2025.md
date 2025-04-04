@@ -27,11 +27,11 @@ Organización & epmezar el primer Sprint.
 
 | **Time**       | **Item** | **Presenters** |
 |----------------|----------|----------------|
-| 09:05 - 09:20  | 1) **Intro** – práctica de los demás países. <br> 2) **Separación de Jira**: separación de la parte del testing. <br> 3) **Inicio del primer Sprint**, del 1 al 4 de abril con el objetivo final de definir el MVP. <br> 4) **Flujo de trabajo para la reunión Daily**: breve aportación de cada miembro durante 1 minuto aprox. <br> 5) **Crear la tarea de Entidad Relación**. Asignar la tarea a Alberto. <br> 6) **Repartir las Historias de Usuario** – autogestión, Ana Belen, Nau y Jose. <br> 7) **Ofrecer la Plantilla de Planificación a Ayelén** para la reunión con el Cliente Final. <br> 8) **Documentar el MVP** después de la reunión con Arancha y ajustar la Plantilla de Planificación. | Marta, Ayelén, Grigory |
+| 09:05 - 09:20  | 1) UMLs case preparados <br> 2) **Separación de Jira**: separación de la parte del testing. Puede ser - somos 12 personas. <br> 3) **Cierre del primer Sprint** <br> 4) Jira de FE <br> 5) 4) Resumen de la reunion con el Cliente Final sobre el MVP <br> | Marta, Ayelén, Grigory |
 
 
 ---
 
 ## 📘 Decisions
-🌱  
-🌱 
+🌱  Cerrar el primer Sprint
+🌱  Separar el Jira (BE/Testing)
