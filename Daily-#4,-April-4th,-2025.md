@@ -19,7 +19,7 @@ Apr 4, 2025
 ---
 
 ## 📕 Goals
-Organización & epmezar el primer Sprint.
+Cerrar el primer Sprint.
 
 ---
 
