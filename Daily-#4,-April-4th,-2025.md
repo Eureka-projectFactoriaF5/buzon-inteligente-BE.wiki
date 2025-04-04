@@ -33,5 +33,5 @@ Organización & epmezar el primer Sprint.
 ---
 
 ## 📘 Decisions
-🌱 Alberto - diagrama de relación.  
-🌱 Ana Belen - UMLs (cont).
+🌱  
+🌱 
