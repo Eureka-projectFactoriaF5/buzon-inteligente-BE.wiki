@@ -27,7 +27,7 @@ Organización & epmezar el primer Sprint.
 
 | **Time**       | **Item** | **Presenters** |
 |----------------|----------|----------------|
-| 09:05 - 09:20  | 1) UMLs case preparados <br> 2) **Separación de Jira**: separación de la parte del testing. Puede ser - somos 12 personas. <br> 3) **Cierre del primer Sprint** <br> 4) Jira de FE <br> 5) 4) Resumen de la reunion con el Cliente Final sobre el MVP <br> | Marta, Ayelén, Grigory |
+| 09:05 - 09:20  | 1) UMLs casi preparados <br> 2) **Separación de Jira**: separación de la parte del testing. Puede ser - somos 12 personas. <br> 3) **Cierre del primer Sprint** <br> 4) Jira de FE <br> 5) Resumen de la reunion con el Cliente Final sobre el MVP <br> | Marta, Ayelén, Grigory |
 
 
 ---
