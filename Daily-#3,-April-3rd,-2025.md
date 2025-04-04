@@ -19,7 +19,7 @@ Apr 3, 2025
 ---
 
 ## 📕 Goals
-Organización & epmezar el primer Sprint.
+Documentar planificación del proyecto con MVP para la reunion col el Cliente Final.
 
 ---
 
