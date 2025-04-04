@@ -124,9 +124,10 @@ Opciones: `Pequeño / Mediano / Grande`
 
 ---
 
-### 4. Apertura Automática del Compartimento
+### 4. Apertura del Compartimento
 
-Instrucción: “Deposite el paquete y cierre la puerta”
+Se abren automáticamente los compartimentos de los paquetes seleccionados.  
+Instrucción: “Recoge tu(s) paquete(s) y cierra la puerta”
 
 ---
 
