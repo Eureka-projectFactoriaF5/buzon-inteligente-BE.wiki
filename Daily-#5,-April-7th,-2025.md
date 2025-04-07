@@ -16,7 +16,7 @@ Sincronización y control del Stakeholder.
 
 | **Time**       | **Item** | **Presenters** |
 |----------------|----------|----------------|
-| 12:50 - 13:05  | 1) **Alejandro**: demostración del diseño en Figma. <br> 2) **Mabel**: Creación de Epics y revisión de historiales de usuarios en Jira. <br> 3) **Ayelén**: Finalización de UMLs & Diagrama entidad relación. | Alejandro, Mabel, Ayelén |
+| 12:50 - 13:05  | 1) **Alejandro**: demostración del diseño en Figma. <br> 2) **Mabel**: creación de Epics y revisión de historiales de usuarios en Jira. <br> 3) **Ayelén**: finalización de UMLs & Diagrama entidad relación. | Alejandro, Mabel, Ayelén |
 
 
 ---
