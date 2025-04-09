@@ -8,7 +8,7 @@ Equipo BE.
 ---
 
 ## 📕 Goals
-Discutir la situación actual.
+Sincronización y control del Stakeholder.
 
 ---
 
@@ -16,10 +16,15 @@ Discutir la situación actual.
 
 | **Time**       | **Item** | **Presenters** |
 |----------------|----------|----------------|
-| 09:25 - 09:40  | 1) **Mabel**: hice todos los Epics, arreglé la parte de FE para lanzar el sprint 2 con el fin de estar sincronizado con otro equipo, hice epics para testing. <br> 2) **Ana B. y Nau**: Eduardo está revisando los UMLs. <br> 3) **Lanny**: ofreció varias tareas como aportación para iniciar el proyecto. <br> 4) **Ayelén**: propuso empezar a repartir las tareas. <br> 5) **Grigory**: plantilla para reunión 14/04/2025 con el Cliente Final y Wiki update.  | Mabel, Ana B., Nau, Lanny, Ayelén, Grigory |
+| 09:25 - 09:40  | 1) **Yeferson**: Modelo del user + token y auth control <br> 2) **Ayelén**: tareas de 4 sprints con Mabel y Grigory + PR review. <br> 3) **Mabel**: tareas para 4 sprints + PR review. <br> 4) **Grigory**: tareas para 4 sprints + wiki update. <br> 5) **Ana B.**: Application properties y CORS config. 6) **Mabel**: tareas para 4 sprints + PR review. <br> | Mabel, Ana B., Nau, Lanny, Ayelén, Grigory |
 
+---
+
+## ✅ Action items de Arancha
+- [x] Sustitución del equipo de scrum FE.
+- [x] Sólo quedan 10 días - gestión del tiempo.
 
 ---
 
 ## 📘 Decisions
-🌱 Empezar con el registro para ser sincronizado con FE.
+🌱 Asignar a Lidia y Carlota como FE scrums.
