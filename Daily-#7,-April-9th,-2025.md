@@ -27,4 +27,4 @@ Sincronización y control del Stakeholder.
 ---
 
 ## 📘 Decisions
-🌱 Asignar a Lidia y Carlota como FE scrums.
+🌱 Asignar a Lidia y Carlota FE scrums.
