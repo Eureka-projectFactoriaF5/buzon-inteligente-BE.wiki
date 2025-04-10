@@ -16,10 +16,10 @@ Discutir la situación actual.
 
 | **Time**       | **Item** | **Presenters** |
 |----------------|----------|----------------|
-| 08:35 - 08:50  | 1) **Yeferson**: Modelo del user + token y auth control <br> 2) **Ayelén**: tareas de 4 sprints con Mabel y Grigory + PR review. <br> 3) **Mabel**: tareas para 4 sprints + PR review. <br> 4) **Grigory**: tareas para 4 sprints + wiki update. <br> 5) **Ana B.**: Application properties y CORS config. <br>  6) **Marta**: día de baja, seguirá con la tarea prioritaria. <br> 7) **Nau**: Mob programming - flujo de usuario con Alejandra. <br> 8) **Alberto y Jose**: código del user. <br> 9) **Juan Esteban**: login controller. <br> 10) **Lanny**: encriptación del script. <br> | Yeferson, Ayelén, Mabel, Grigory, Ana B., Marta, Nau, Alberto, Jose, Juan Esteban, Lanny. |
+| 08:35 - 08:50  | 1) **Ayelén**: no haremos recuperacion de contraseña ni la fakearemos, sí permitiremos el cambio de contraseña, cuando se registe el usuario será asignado al id de un Locker mediante método random, será en perfil que se genere la credencial permanente, no permitiremos el cambio de la credencial permanente. <br> 2) **Lanny**: los filtros en la revisión de Arancha + seguimos con los tests . <br> 3) **Ana B. & Nau**: listo para una nueva tarea - última actividad - application props. <br> 4) **Yeferson**: la revisión de PRs, fix conexión de base de datos + user contorller + filter class con web token. <br> 5) **Juan**: user details service. <br>  6) **Jose**: listo para una nueva tarea. <br> 7) **Alberto**: CORS merged a dev. <br> 8) **Mabel**: Jira para testing. <br> 9) **Grigory**: identificada 1 tarea duplicada + wiki update. <br> | Ayelén, Lanny, Ana B., Nau, Yeferson, Juan, Jose, Alberto, Mabel, Grigory. |
 
 
 ---
 
 ## 📘 Decisions
-🌱 Asignar a Lidia y Carlota FE scrums.
+🌱 Determinar la prioridad de registro y login => endpoints y controladores para sincronizarse con FE.
