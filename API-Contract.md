@@ -4,16 +4,18 @@ Esta documentación define los endpoints del backend para el MVP del Proyecto Bu
 
 El propósito es que el equipo de frontend conozca:
 
-- La URL base y los endpoints disponibles  
-- Los métodos HTTP a utilizar  
-- El formato JSON esperado en las peticiones (Request) y respuestas (Response)  
-- Los códigos de estado HTTP y ejemplos de error  
+- La URL base y los endpoints disponibles.
+- Los métodos HTTP a utilizar.
+- El formato JSON esperado en las peticiones (Request) y las respuestas (Response).
+- Los códigos de estado HTTP y ejemplos de error.
 
 ---
 
 ## 2. Base URL
 
-En entorno de desarrollo local:
+Para el entorno de desarrollo local, la API estará disponible en:
+
+**Base URL:**
 
 ```
 http://localhost:8080
@@ -23,15 +25,13 @@ http://localhost:8080
 
 ## 3. Endpoints de Autenticación
 
-Todos los endpoints relacionados con autenticación se agrupan bajo:
+Los endpoints de autenticación se agrupan bajo el path `/api/auth`.
 
-```
-/api/auth
-```
+En este grupo se incluyen las funcionalidades de registro y login.
 
-> ⚠️ **Nota de seguridad:**  
-Los endpoints bajo `/api/auth/**` son públicos (no requieren token).  
-Los demás endpoints (como `/user/**`) requerirán:
+**Nota de Seguridad:**  
+Los endpoints bajo `/api/auth/**` son públicos, por lo que no requieren token.  
+Los demás endpoints (por ejemplo, `/user/**`) estarán protegidos y requerirán incluir el header:
 
 ```
 Authorization: Bearer <token>
@@ -39,7 +39,7 @@ Authorization: Bearer <token>
 
 ---
 
-### 3.1 Registro de Usuario
+### 3.1. Registro de Usuario
 
 **Endpoint:**
 
@@ -49,9 +49,9 @@ POST http://localhost:8080/api/auth/register
 
 **Descripción:**
 
-Registra un nuevo usuario. La contraseña debe ser enviada en Base64.
+Registra un nuevo usuario en el sistema. Se espera que el frontend envíe los datos del usuario codificados correctamente según lo especificado (la contraseña en Base64).
 
-**Request Body (JSON):**
+**Formato del Request Body (JSON):**
 
 ```json
 {
@@ -59,20 +59,22 @@ Registra un nuevo usuario. La contraseña debe ser enviada en Base64.
   "userName": "Juan",
   "userSurname": "Pérez",
   "userEmail": "juan.perez@example.com",
-  "userPassword": "cGFzc3dvcmQ="
+  "userPassword": "cGFzc3dvcmQ=" // La contraseña se debe enviar codificada en Base64
 }
 ```
 
-**Proceso interno:**
+---
 
-- Verifica si el email ya está registrado  
-- Decodifica la contraseña desde Base64  
-- Encripta con BCrypt  
-- Crea entidad `User` (sin `userId`, se genera automáticamente)  
-- Establece `credentialId` y `lockerId` en 0L  
-- Guarda en base de datos  
+**Proceso Interno del Registro:**
 
-**Response Body (éxito):**
+- Se verifica que el email no esté registrado.
+- Se decodifica la contraseña de Base64.
+- La contraseña decodificada se encripta con BCrypt (usando el bean `PasswordEncoder` definido en `SecurityConfig`).
+- Se crea la entidad `User` usando un constructor sin `userId` (este se genera automáticamente).
+- Se establecen valores por defecto para `credentialId` y `lockerId` (por ejemplo, `0L`).
+- Se guarda la entidad en la base de datos.
+
+**Formato del Response Body (JSON):**
 
 ```json
 {
@@ -80,12 +82,12 @@ Registra un nuevo usuario. La contraseña debe ser enviada en Base64.
 }
 ```
 
-**Códigos de estado:**
+**Códigos de Estado HTTP:**
 
-- `201 Created` – registro exitoso  
-- `400 Bad Request` – email duplicado o error en la codificación
+- `201 Created`: Registro exitoso.
+- `400 Bad Request`: Si el email ya está registrado o se produce un error (por ejemplo, al decodificar la contraseña).
 
-**Ejemplos de error:**
+**Ejemplos de Error:**
 
 ```json
 {
@@ -101,7 +103,7 @@ Registra un nuevo usuario. La contraseña debe ser enviada en Base64.
 
 ---
 
-### 3.2 Login de Usuario
+### 3.2. Login de Usuario
 
 **Endpoint:**
 
@@ -111,24 +113,26 @@ POST http://localhost:8080/api/auth/login
 
 **Descripción:**
 
-Autentica al usuario y genera un token JWT para acceder a endpoints protegidos.
+Autentica al usuario utilizando sus credenciales (email y contraseña en Base64) y genera un token JWT, que se utilizará para acceder a los endpoints protegidos del sistema.
 
-**Request Body (JSON):**
+**Formato del Request Body (JSON):**
 
 ```json
 {
   "email": "juan.perez@example.com",
-  "password": "cGFzc3dvcmQ="
+  "password": "cGFzc3dvcmQ=" // Contraseña codificada en Base64.
 }
 ```
 
-**Proceso interno:**
+---
 
-- Usa `LoginService` + `AuthenticationManager` para autenticar  
-- Si es válido → se genera token JWT (usando `JwtUtils`)  
-- Se devuelve DTO con el token
+**Proceso Interno del Login:**
 
-**Response Body (éxito):**
+- Se utiliza el `LoginService` y el `AuthenticationManager` para autenticar al usuario.
+- Si la autenticación es exitosa, se genera un token JWT mediante la utilidad `JwtUtils`.
+- Se devuelve un objeto DTO con el token generado.
+
+**Formato del Response Body (JSON):**
 
 ```json
 {
@@ -136,12 +140,12 @@ Autentica al usuario y genera un token JWT para acceder a endpoints protegidos.
 }
 ```
 
-**Códigos de estado:**
+**Códigos de Estado HTTP:**
 
-- `200 OK` – autenticación exitosa  
-- `401 Unauthorized` – credenciales incorrectas o usuario no encontrado
+- `200 OK`: Autenticación exitosa y se retorna el token.
+- `401 Unauthorized`: Si las credenciales son incorrectas o no se encuentra el usuario.
 
-**Ejemplo de error:**
+**Ejemplo de Error:**
 
 ```json
 {
@@ -153,27 +157,38 @@ Autentica al usuario y genera un token JWT para acceder a endpoints protegidos.
 
 ## 4. Consideraciones Adicionales
 
-### Headers requeridos:
+### Headers Requeridos:
+
+Todas las peticiones deben enviar el header:
 
 ```
 Content-Type: application/json
-Authorization: Bearer <token>   // para endpoints protegidos
 ```
 
-### Contraseñas:
+### Autorización en Endpoints Protegidos:
 
-Se deben enviar codificadas en Base64 desde el frontend.  
-Luego se decodifican y encriptan en backend.
+Para acceder a endpoints fuera de `/api/auth/**` (por ejemplo, `/user/**`), el frontend debe incluir en el header:
 
-### Entorno:
+```
+Authorization: Bearer <token>
+```
 
-En desarrollo, usar:
+El token se obtiene tras un login exitoso.
+
+### Formato de Contraseñas:
+
+Las contraseñas se envían en Base64 para el transporte y se decodifican en el backend.  
+Asegurarse de la codificación correcta antes de enviar los datos.
+
+### Configuración del Entorno:
+
+En desarrollo, la Base URL es:
 
 ```
 http://localhost:8080
 ```
 
-En producción → actualizar la URL según despliegue.
+Pero se debe actualizar según el entorno de despliegue.
 
 ---
 
@@ -181,18 +196,18 @@ En producción → actualizar la URL según despliegue.
 
 ### Registro de Usuario
 
-- **Método:** POST  
-- **URL:** `http://localhost:8080/api/auth/register`  
-- **Body:** ver ejemplo  
-- **Respuesta:** `{ "message": "Success" }`  
-- **Códigos:** `201` (éxito), `400` (error)
+- **Método HTTP:** POST  
+- **URL Completa:** `http://localhost:8080/api/auth/register`  
+- **Request Body:** (ver ejemplo arriba)  
+- **Response Body:** `{ "message": "Success" }`  
+- **Código de Estado:** `201` en caso de éxito, `400` en caso de error
 
 ---
 
 ### Login de Usuario
 
-- **Método:** POST  
-- **URL:** `http://localhost:8080/api/auth/login`  
-- **Body:** ver ejemplo  
-- **Respuesta:** `{ "token": "<JWT>" }`  
-- **Códigos:** `200` (éxito), `401` (error)
+- **Método HTTP:** POST  
+- **URL Completa:** `http://localhost:8080/api/auth/login`  
+- **Request Body:** (ver ejemplo arriba)  
+- **Response Body:** `{ "token": "<JWT token>" }`  
+- **Código de Estado:** `200` en caso de éxito, `401` en caso de error
