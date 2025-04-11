@@ -27,5 +27,5 @@ FE: Erika y Emma; BE: Mabel, Marta y Lanny.
 ---
 
 ## 📘 Decisions
-🌱 Cerrar al 2 Sprint.
+🌱 Cerrar al 2 Sprint.  
 🌱 Preparar el documento para reunión con Gonzalo.
