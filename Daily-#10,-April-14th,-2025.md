@@ -16,7 +16,7 @@ Cerrar 2 Sprint & empezar 3 Sprint.
 
 | **Time**       | **Item** | **Presenters** |
 |----------------|----------|----------------|
-| 08:40 - 09:00  | 1) **Marta**: custom user detailes - testeado; detailservice - para testear. <br> 2) **Lanny**: filter json + PRs en la revisión . <br> 3) **Ana B.**: profile + DTO service (para revisar con el equipo). <br> 4) **Juan**: security config + 2 tareas duplicadas de Auth control. <br> 5) **Yeferson**: pendientes PRs para tener dev funcional + el documento API Contract de endpoints. <br>  6) **Nau**: Diagrama UMLs - actualización. <br> 7) **Alejandra**: fix user controller. <br> 8) **Ayelén**: ayuda para Jose y Alberto + preparación la reunión con Gonzalo. <br> 9) **Mabel**: revisión del ticketes y PRs, instalación de DB ubuntu. <br> 10) **Grigory**: Actualización de board de Jira - tareas duplicadas de Juan, revisión de PR, plantilla de confluence para reunión, wiki update. <br>| Marta, Lanny, Jose, Alberto, Ana B., Juan, Yeferson, Nau, Alejandra, Ayelén, Mabel, Grigory. |
+| 08:40 - 09:10  | 1) **Lanny**: revisión de PRs, test de security config . <br> 2) **Ayelén**: 3 preguntas para Gonzalo - cierre de session, el servidor y logo. <br> 3) **Nau**: solución de conflictos de dev - tarea 150. <br> 4) **Grigory**: documento para la reunión con Gonzalo + wiki update. <br> 5) **Alberto y Jose**: están listos para nuevas tareas. <br> 6) **Mabel**: revisión del board de sprint 2. <br> 7) **Yeferson y Juan**: revisión el dev para hacer la conexión con el front. <br>| Lanny, Ayelén, Nau, Grigory, Alberto, Jose, Mabel, Yeferson, Juan |
 
 ---
 
