@@ -16,7 +16,7 @@ Repartir las tareas de 3 Sprint.
 
 | **Time**       | **Item** | **Presenters** |
 |----------------|----------|----------------|
-| 09:20 - 09:50  | 1) **Lanny**: revisión de PRs, test de security config . <br> 2) **Ayelén**: 3 preguntas para Gonzalo - cierre de session, el servidor y logo. <br> 3) **Nau**: solución de conflictos de dev - tarea 150. <br> 4) **Grigory**: documento para la reunión con Gonzalo (con POs & equipo de Scrum FE-BE) + wiki update. <br> 5) **Alberto y Jose**: están listos para nuevas tareas. <br> 6) **Mabel**: revisión del board de sprint 2. <br> 7) **Yeferson y Juan**: revisión el dev para hacer la conexión con el front. <br>| Lanny, Marta, Yeferson, Nau, Alejandra, Jose, Alberto, Ana B., Juan, Ayelèn, Mabel, Grigory |
+| 09:20 - 09:50  | 1) **Lanny**: 2-3 tests. <br> 2) **Marta**: organización de Jira - tareas en espera. <br> 3) **Yeferson**: profile y autogeneración fix. <br> 4) **Nau**: locker + mailbox (tarea 153). <br> 5) **Alejandra**: en búsqueda de nueva tarea. <br> 6) **Jose y Alberto**: en búsqueda de nueva tarea. <br> 7) **Ana B.**: profile (con Yeferson). <br> 8) **Juan**: en búsqueda de nueva tarea. <br> 8) **Ayelén**: reunión con el Cliente. <br> 9) **Mabel**: revisión de PRs y cierre de 2 Sprint. <br> 10) **Grigory**: propuesta del cierre de sprint + wiki update. <br>| Lanny, Marta, Yeferson, Nau, Alejandra, Jose, Alberto, Ana B., Juan, Ayelèn, Mabel, Grigory |
 
 ---
 
