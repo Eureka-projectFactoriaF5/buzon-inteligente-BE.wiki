@@ -8,7 +8,7 @@ Equipo BE.
 ---
 
 ## 📕 Goals
-Repartir las tareas de 3 Sprint.
+Discutir la situación actual.
 
 ---
 
