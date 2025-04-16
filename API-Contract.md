@@ -155,7 +155,61 @@ Autentica al usuario utilizando sus credenciales (email y contraseña en Base64)
 
 ---
 
-## 4. Consideraciones Adicionales
+## 4. Endpoints de Perfil de Usuario
+
+Los endpoints de perfil se agrupan bajo el path `/api/profile`.
+
+Estos endpoints permiten obtener y gestionar la información del perfil de usuario.
+
+**Nota de Seguridad:**  
+Todos los endpoints bajo `/api/profile/**` están protegidos y requieren autenticación usando el token JWT.
+
+### 4.1. Obtener Perfil de Usuario
+
+**Endpoint:**
+
+```
+GET http://localhost:8080/api/profile/user/{userId}
+```
+
+**Descripción:**
+
+Recupera la información del perfil asociado a un usuario específico mediante su ID.
+
+**Headers Requeridos:**
+
+```
+Content-Type: application/json
+Authorization: Bearer <tu_token_jwt>
+```
+
+**Formato del Response Body (JSON):**
+
+```json
+{
+  "userDni": "12345678A",
+  "userName": "Juan",
+  "userSurname": "Pérez",
+  "userEmail": "juan.perez@example.com",
+  "role": "USER",
+  "permanentCredential": "ABC123XY"
+}
+```
+
+**Detalles de Implementación:**
+
+Este objeto se genera utilizando el DTO UserProfileResponseDTO, que consolida la información esencial de la entidad User (excluyendo el userId) junto con la permanentCredential de la entidad Profile.
+
+**Códigos de Estado HTTP:**
+
+- `200 OK`: Perfil recuperado exitosamente.
+- `404 Not Found`: Si no se encuentra el perfil para el usuario especificado.
+- `401 Unauthorized`: Si no se proporciona un token válido.
+- `403 Forbidden`: Si el token no tiene permisos para acceder al perfil solicitado.
+
+---
+
+## 5. Consideraciones Adicionales
 
 ### Headers Requeridos:
 
@@ -167,7 +221,7 @@ Content-Type: application/json
 
 ### Autorización en Endpoints Protegidos:
 
-Para acceder a endpoints fuera de `/api/auth/**` (por ejemplo, `/user/**`), el frontend debe incluir en el header:
+Para acceder a endpoints fuera de `/api/auth/**` (por ejemplo, `/api/profile/**` o `/user/**`), el frontend debe incluir en el header:
 
 ```
 Authorization: Bearer <token>
@@ -192,9 +246,11 @@ Pero se debe actualizar según el entorno de despliegue.
 
 ---
 
-## 5. Resumen de Endpoints
+## 6. Resumen de Endpoints
 
-### Registro de Usuario
+### Autenticación
+
+#### Registro de Usuario
 
 - **Método HTTP:** POST  
 - **URL Completa:** `http://localhost:8080/api/auth/register`  
@@ -202,12 +258,20 @@ Pero se debe actualizar según el entorno de despliegue.
 - **Response Body:** `{ "message": "Success" }`  
 - **Código de Estado:** `201` en caso de éxito, `400` en caso de error
 
----
-
-### Login de Usuario
+#### Login de Usuario
 
 - **Método HTTP:** POST  
 - **URL Completa:** `http://localhost:8080/api/auth/login`  
 - **Request Body:** (ver ejemplo arriba)  
 - **Response Body:** `{ "token": "<JWT token>" }`  
 - **Código de Estado:** `200` en caso de éxito, `401` en caso de error
+
+### Perfil de Usuario
+
+#### Obtener Perfil de Usuario
+
+- **Método HTTP:** GET  
+- **URL Completa:** `http://localhost:8080/api/profile/user/{userId}`  
+- **Headers:** `Content-Type: application/json` y `Authorization: Bearer <token>`  
+- **Response Body:** (ver ejemplo arriba)  
+- **Código de Estado:** `200` en caso de éxito, `404` si no existe, `401` o `403` para errores de autenticación
