@@ -46,7 +46,7 @@
 
 ## 🗓️ Próxima Reunión
 
-- **Última reunión será la presentación final**
+- **Última reunión será la presentación final 30/04/2025**
 - 📍 Lugar: Corvera  
 - 🕙 Hora: 10:00  
 - Cada uno de los 23 miembros del equipo participará
