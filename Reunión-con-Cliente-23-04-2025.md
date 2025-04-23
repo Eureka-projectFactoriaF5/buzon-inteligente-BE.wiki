@@ -38,15 +38,15 @@
 
 ## 🔜 Próximos Pasos
 
-- [ ] Esperar confirmación de Gonzalo por correo (24/04)
-- [ ] Preparar la presentación final en Corvera
-- [ ] Dividir la presentación final en tres partes: Frontend, Backend y Testing
+- [x] Esperar confirmación de Gonzalo por correo (24/04)
+- [x] Preparar la presentación final en Corvera
+- [x] Dividir la presentación final en tres partes: Frontend, Backend y Testing
 
 ---
 
 ## 🗓️ Próxima Reunión
 
-- Posiblemente **última reunión será la presentación final**
+- **Última reunión será la presentación final**
 - 📍 Lugar: Corvera  
 - 🕙 Hora: 10:00  
 - Cada uno de los 23 miembros del equipo participará
