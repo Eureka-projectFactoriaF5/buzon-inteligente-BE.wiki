@@ -9,6 +9,7 @@
 - Grigory Vladimiro (Scrum Master)  
 - Emma Lanza (Frontend)  
 - Alberto García (Backend)  
+- Ana Álvarez (Administración)
 
 ---
 
