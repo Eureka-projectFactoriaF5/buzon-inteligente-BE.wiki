@@ -16,9 +16,9 @@ Discutir la situación actual.
 
 | **Time**       | **Item** | **Presenters** |
 |----------------|----------|----------------|
-| 11:45 - 12:00  | 1) **Marta**: register para terminar. <br> 2) **Lanny**: feature de profile + mailbox. <br> 3) **Ana B.**: actua a los cambios, actualización de UML, búsqueda de nuevas tareas. <br> 4) **Juan**: mailbox service + controller de mailbox. <br> 5) **Alejandra**: userID + búsqueda de nuevas tareas. <br> 6) **Alberto**: fix del código de accesso. <br> 7) **Jose**: en búsqueda de nuevas tareas. <br> 8) **Nau**: actualización de entidades. <br> 9) **Ayelén**: invesigaciónes del estado del Proyecto, preparación para la reunión con FE. <br> 10) **Yeferson**: locker + otras funciones. <br> 11) **Grigory**: iniciativa de reducción del MVP + Wiki update. <br> | Marta, Lanny, Mabel, Ana B., Juan, Alejandra, Alberto, Jose, Nau, Ayelén, Yeferson, Grigory.|
+| 11:45 - 12:00  | 1) **Lanny**: revisión de última actualización para no romper todo. <br> 2) **Juan**: en espera del mergeo. <br> 3) **Mabel**: revisión de PRs. <br> 4) **Ayelén**: reducción de MVP - 2 items, revisión de Jira: la prioridad a las tareas 88-89-90. <br> 5) **Grigory**: actualización de data.sql + wiki update. <br> 6) **Alberto**: necesita comprobar si logout esta bién. <br>  | Lanny, Juan, Mabel, Ayelén, Grigory, Alberto. |
 
 ---
 
 ## 📘 Decisions
-🌱 Propuesta para el Cliente: quitar "mis notificaciones" (Desktop) y "continuar entrega parcial" (locker). 
+🌱 Negociar y confirmar el nuevo MVP con el Cliente.
