@@ -275,3 +275,22 @@ Pero se debe actualizar según el entorno de despliegue.
 - **Headers:** `Content-Type: application/json` y `Authorization: Bearer <token>`  
 - **Response Body:** (ver ejemplo arriba)  
 - **Código de Estado:** `200` en caso de éxito, `404` si no existe, `401` o `403` para errores de autenticación
+
+### Mailboxes 
+
+#### Obtener Buzón Disponible
+
+- **Método HTTP:** GET  
+- **URL Completa:** `http://localhost:8080/api/mailboxes/available?mailboxSizeId={mailboxSizeId}`  
+- **Headers:** `Content-Type: application/json`
+- **Response Body:**  
+  ```json
+  {
+    "mailboxId": 12,
+    "sizeId": 1,
+    "lockerId": 3,
+    "statusId": 1,
+    "mailboxNumber": 4
+  }
+
+- **Código de Estado:** `200` en caso de éxito, `404` No hay buzones libres del tamaño solicitado ni de tamaños superiores, `401` o `403` para errores de autenticación
