@@ -342,6 +342,66 @@ Authorization: Bearer <tu_token_jwt>
 - **200 OK**: Lista obtenida correctamente.
 - **404 Not Found**: Perfil inexistente o sin códigos asociados.
 
+### 5.3. Actualizar el estado del Códigos de Acceso y crear paquete en su caso
+
+PUT http://localhost:8080/api/accesscode/{accessCodeId}
+
+*Descripción*: Actualiza el estado del accessCode y realiza las acciones pertinentes para cada estado.
+
+*Headers Requeridos*:
+
+Content-Type: application/json
+
+*Request Body (JSON)*:
+```json
+[
+	{
+	  "mailboxId": 1,
+	  "accessCodeStatusId": 3
+	}
+]
+```
+En caso de que el estado sea el 2, "Entrega fallida", no hay que poner el mailbox.
+```json
+[
+	{
+	  "accessCodeStatusId": 2
+	}
+]
+```
+
+*Response Body (JSON)*:
+
+```json
+{
+    "accessCodeId": 1,
+    "updateOn": "2025-04-25T19:27:17.1075943",
+    "accessCodeStatus": {
+        "accessCodeStatusId": 6,
+        "accessCodeStatusName": "Recogido parcialmente"
+    },
+    "userName": "Bob",
+    "userSurname": "Esponja",
+    "userDni": "756666666A"
+}
+```
+
+*Consideraciones para el Frontend*:
+
+| Estado                 | Id  | Acciones                                                                              |
+| ---------------------- | --- | ------------------------------------------------------------------------------------- |
+| Entrega fallida        | 2   |                                                                                       |
+| Entregado parcialmente | 3   | Crea el paquete y  cambia estado del buzón a ocupado                                  |
+| Entregado              | 4   | Crea el paquete, cambia el estado del buzón a ocupado y del accessCode a locked= true |
+| Pospuesto              | 5   |                                                                                       |
+| Recogido parcialmente  | 6   | Cambia el estado del buzón a libre                                                    |
+| Recogido               | 7   | Cambia el estado del buzón a libre                                                    |
+- El estado 8, "No recogido", se gestiona de otra forma.
+
+*Códigos de Estado HTTP*:
+
+- *200 OK*: Lista obtenida correctamente.
+
 ## 6. Mailboxes ( En desarrollo)
 
 ### 6.1. Obtener Buzón Disponible
