@@ -18,7 +18,7 @@ El buzón inteligente está diseñado para optimizar la recepción de paquetes y
 ## Generación de Códigos de Acceso y Asociación con Compras
 
 ### Creación del Código:
-- Al realizar una compra, se genera un código de acceso de forma automática en la plataforma web.
+- Al realizar una compra, el usuario genera un código de acceso en la plataforma web.
 - El usuario creará un **nombre identificativo** para el código, facilitando la relación con la compra.
 
 ### Relación con la Compra:
